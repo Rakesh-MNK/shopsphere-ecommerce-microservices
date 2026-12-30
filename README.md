@@ -373,15 +373,6 @@ A card number ending in **`0000`** (or payment method **`FAIL`**) is declined by
 ```json
 { "items": [ { "productId": 1, "quantity": 1 } ], "paymentMethod": "CARD", "cardNumber": "4111111111110000" }
 ```
-
-### Screenshots
-
-<!-- Add your screenshots to a docs/images folder, then uncomment these lines -->
-<!-- ![Eureka dashboard](docs/images/eureka-dashboard.png) -->
-<!-- ![Postman runner results](docs/images/postman-runner.png) -->
-
----
-
 ## 📚 API Reference
 
 Base URL: `http://localhost:8080`
